@@ -1,5 +1,7 @@
 # Documentation
 
+***
+
 ### Table of contents:
 1. Setup the Raspberry Pi and the DHT22 sensor
 2. Create ThingSpeak-channel
@@ -9,7 +11,7 @@
 6. Create Thingspeak React and ThingHTTP
 7. **Addition**: Two sensors and check for invalid values
 
-
+***
 
 ### 1. Setup the Raspberry Pi and the DHT22 sensor
 
@@ -27,6 +29,7 @@ From left to right, the pins of the sensor mean the following:
 Connect pin 1 with a *3V3 power* pin of your Raspberry Pi, pin 2 with the *GPIO pin* you want to use and pin 3 obviously with a *Ground* pin of your Raspberry Pi.
 
 And thats basically the whole setup. Admittedly, that does not look very nice, but it does what it´s supposed to do.
+
 
 ### 2. Create Thingspeak-channel
 
